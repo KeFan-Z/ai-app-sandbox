@@ -1,0 +1,19 @@
+[project]
+name = "ai-app-sandbox"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ShiMing", email = "ZKF1225@outlook.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.166.0",
+]
+
+[project.scripts]
+ai-app-sandbox = "ai_app_sandbox:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
