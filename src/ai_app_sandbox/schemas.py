@@ -12,6 +12,10 @@ class GreetRequest(BaseModel):
         max_length=50,
         description="要问候的人的名字",
     )
+    # 新增 title 字段，可选，且只能用正则校验
+    title: str | None = Field(
+        default=None, pattern=r"^(Mr\.|Ms\.)$", description="头衔"
+    )
 
 
 class GreetResponse(BaseModel):

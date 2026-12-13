@@ -20,6 +20,6 @@ def health_check():
 def greet_user(request: GreetRequest):
     """接收 JSON 请求体，调用业务逻辑。"""
     # request 是一个 Pydantic 对象，通过 .name 拿到真实数据
-    message = build_greeting(request.name)
+    message = build_greeting(request.name, request.title)
     # 直接返回字典，FastAPI 会根据 response_model 自动校验并转为 JSON
     return {"message": message}

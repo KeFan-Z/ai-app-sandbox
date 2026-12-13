@@ -29,3 +29,10 @@ def test_build_greeting_boundary_length():
     long_name = "A" * 50
     result = build_greeting(long_name)
     assert result == f"Hello, {long_name}!"
+
+
+# 在原有文件末尾加上这个用例
+def test_build_greeting_with_title():
+    """测试带头衔的问候"""
+    result = build_greeting("Smith", title="Mr.")
+    assert result == "Hello, Mr. Smith!"
