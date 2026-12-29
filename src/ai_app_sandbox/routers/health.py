@@ -1,5 +1,6 @@
 # src/ai_app_sandbox/routers/health.py
 
+import os
 from typing import Annotated
 
 from fastapi import APIRouter, Depends
