@@ -30,6 +30,7 @@ dev = [
 target-version = "py313"
 line-length = 100
 src = ["src"]
+allowed-confusables = ["：", "，"]
 
 [tool.ruff.lint]
 select = [
