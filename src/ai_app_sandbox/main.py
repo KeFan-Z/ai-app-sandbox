@@ -2,11 +2,11 @@
 
 from fastapi import FastAPI
 
-from ai_app_sandbox.config import APP_NAME
+from ai_app_sandbox.config import get_settings
 from ai_app_sandbox.routers import health
 
-# 创建 FastAPI 实例
-app = FastAPI(title=APP_NAME)
+settings = get_settings()
 
-# 挂载路由
+app = FastAPI(title=settings.app_name)
+
 app.include_router(health.router)
