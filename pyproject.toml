@@ -30,7 +30,6 @@ dev = [
 target-version = "py313"
 line-length = 100
 src = ["src"]
-allowed-confusables = ["：", "，"]
 
 [tool.ruff.lint]
 select = [
@@ -43,6 +42,7 @@ select = [
     "SIM", # flake8-simplify: 可简化的写法
     "RUF", # Ruff 自有规则
 ]
+allowed-confusables = ["：", "，"]
 ignore = [
     "E501", # 行过长由 formatter 处理，避免 check 和 format 重复报警
 ]
