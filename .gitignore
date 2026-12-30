@@ -170,6 +170,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.env.production
 
 # Conda environments
 conda-meta/
