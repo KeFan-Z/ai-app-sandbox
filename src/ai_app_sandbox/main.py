@@ -11,6 +11,7 @@ from fastapi.responses import JSONResponse
 from ai_app_sandbox.config import get_settings
 from ai_app_sandbox.logging_config import setup_logging
 from ai_app_sandbox.routers import health
+from ai_app_sandbox.routers import items as items_router
 from ai_app_sandbox.services.greet import build_greeting
 
 setup_logging()
@@ -18,6 +19,7 @@ logger = structlog.get_logger(__name__)
 
 settings = get_settings()
 app = FastAPI(title=settings.app_name)
+app.include_router(items_router.router)
 
 
 @app.middleware("http")
